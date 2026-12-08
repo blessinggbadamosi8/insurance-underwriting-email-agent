@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Local datasets
+data/raw/
+*.eml
+*.msg
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# macOS 
+.DS_Store
